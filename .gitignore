@@ -1,0 +1,12 @@
+# XcodeGen generates the project from project.yml
+*.xcodeproj
+*.xcworkspace
+
+# Build output
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+
+# macOS noise
+.DS_Store
