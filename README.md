@@ -65,6 +65,9 @@ and Xcode + the iOS Simulator are already installed.
 
 ## Notes
 
+- **Why `macos-15-intel`?** GitHub's arm64 macOS runners can sit in a long queue
+  under capacity pressure. The Intel pool schedules almost immediately and is
+  still free for public repos. Prefer arm64? Change `runs-on` back to `macos-15`.
 - Building and running in the **Simulator** needs only a free Apple ID.
 - Installing on a **physical iPhone** or shipping to the App Store needs the
   **Apple Developer Program** ($99/year).
